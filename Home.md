@@ -1,0 +1,2 @@
+Welcome to the Pure-Vanilla-cookie wiki!
+Cookie run kingdom is a game you can play which is like runner.fighting and more! Pure vanilla cookie is not a girl, he's a boy. You may seen him look like a girl but no! You cam download it at appstore! That's all information I wanna tell you. Bye
